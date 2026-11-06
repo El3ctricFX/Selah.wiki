@@ -7,7 +7,6 @@
   <li><a href="Editor-Guide"><strong>Editor & Formatting Guide</strong></a> - Learn how to use slash commands, markdown, and wiki-links.</li>
   <li><a href="Theming"><strong>Theming & Customization</strong></a> - Make Selah look exactly how you want with covers, icons, fonts, and custom CSS.</li>
   <li><a href="Data-and-Sync"><strong>Data, Backups & Sync</strong></a> - How to keep your notes safe and sync them across devices.</li>
-  <li><a href="Shortcuts"><strong>Keyboard Shortcuts</strong></a> - Speed up your workflow.</li>
   <li><a href="Plugins"><strong>Plugins & Extensions</strong></a> - Learn how to install community plugins to supercharge your vault.</li>
   <li><a href="https://github.com/El3ctricFX/selah-plugins/wiki" target="_blank"><strong>Developer Documentation (External)</strong></a> - Want to build your own plugin? Head over to the Plugin Registry Wiki.</li>
 </ul>
